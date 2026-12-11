@@ -1,7 +1,7 @@
 # Afm-TUI-FM на Go
 Терминальный ФМ на Go с двумя панелями, встроенным VT и внешними действиями через me
 
-Написано при поддержке AI agents-- DEEPSEEK Flash 4.1 1017 /  review chat -- Gemini
+Написано при поддержке AI agent-- DEEPSEEK Flash 4.1 1017 /  review chat -- Gemini
 
 # AFM — файловый менеджер, у которого действия живут снаружи
 
